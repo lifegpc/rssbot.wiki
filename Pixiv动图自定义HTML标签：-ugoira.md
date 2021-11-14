@@ -13,6 +13,7 @@ Pixiv动图（zip格式）的位置。
 ## 注意
 - 获取文件时不会带上pixiv的[referer](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referer)，因此可能需要反代。
 - Pixiv动图支持需要加载[RSSBotLib](https://github.com/lifegpc/ffmpeg-study/tree/master/rssbotlib)。
+- 需要开启设置里的[downloadMediaFile](https://github.com/lifegpc/rssbot#downloadmediafile)。
 ## 示例
 以[这个](https://www.pixiv.net/artworks/93759436)为示例：
 ```html
